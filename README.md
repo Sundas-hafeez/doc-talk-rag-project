@@ -21,7 +21,7 @@ An end-to-end Retrieval-Augmented Generation (RAG) chatbot that lets users uploa
 
 ## Setup & Usage
 1. Open the notebook in Google Colab and add `GEMINI_API_KEY` in **Colab Secrets** (with Notebook access enabled).
-2. 2. Run all cells in `DocTalk_rag_bot_project.ipynb` (Runtime → Run all).
+2.   Run all cells in `DocTalk_rag_bot_project.ipynb` (Runtime → Run all).
 3. Launch the Gradio interface, upload a PDF (e.g., `generative_ai_notes.pdf`), and ask a question.
 
 ## Security Note
