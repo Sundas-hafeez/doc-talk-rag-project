@@ -2,6 +2,7 @@
 
 An end-to-end Retrieval-Augmented Generation (RAG) chatbot that lets users upload a PDF document, ask questions, get grounded answers with source page citations, and interact through a Gradio web UI.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sundas-hafeez/doc-talk-rag-project/blob/main/DocTalk_rag_bot_project.ipynb)
 
 ## Demo
 ![DocTalk Demo](Screenshot_20261215-155253.png)
