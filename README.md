@@ -2,6 +2,11 @@
 
 An end-to-end Retrieval-Augmented Generation (RAG) chatbot that lets users upload a PDF document, ask questions, get grounded answers with source page citations, and interact through a Gradio web UI.
 
+
+## Demo
+![DocTalk Demo](Screenshot_20261215-155253.png)
+
+
 ## Features
 - **PDF Text Extraction & Chunking:** Extracts text per page using `pypdf` and splits it into overlapping chunks while preserving page metadata.
 - **Semantic Retrieval:** Generates embeddings with `sentence-transformers` (`all-MiniLM-L6-v2`) and ranks top matching chunks via cosine similarity.
